@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.chromatic3d.tranquilist",
+      "sha256_cert_fingerprints": [
+        "92:72:EF:0B:44:6A:DC:39:A2:4F:C9:96:5D:C5:2E:1C:44:77:56:2F:C6:F4:80:A1:73:89:7C:2B:A0:88:71:9A"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.chromatic3d.tranquilist.debug",
+      "sha256_cert_fingerprints": [
+        "7F:5B:A8:AE:52:E5:AD:D7:C6:DE:6D:DF:F2:AF:A6:00:7D:85:6A:BB:25:CF:16:42:84:65:CA:02:76:56:04:E1"
+      ]
+    }
+  }
+]
