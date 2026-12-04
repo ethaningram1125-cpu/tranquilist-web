@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.chromatic3d.tranquilist",
       "sha256_cert_fingerprints": [
-        "92:72:EF:0B:44:6A:DC:39:A2:4F:C9:96:5D:C5:2E:1C:44:77:56:2F:C6:F4:80:A1:73:89:7C:2B:A0:88:71:9A"
+        "92:72:EF:0B:44:6A:DC:39:A2:4F:C9:96:5D:C5:2E:1C:44:77:56:2F:C6:F4:80:A1:73:89:7C:2B:A0:88:71:9A",
+        "C3:AF:29:DE:89:BA:C3:5E:5D:9B:63:4D:55:0F:38:1A:FD:A4:60:E8:2D:E8:6E:FB:54:88:2D:0B:20:46:D6:80"
       ]
     }
   },
