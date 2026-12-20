@@ -1,5 +1,5 @@
 {
   "android": {"versionCode": 33, "versionName": "1.2.1"},
-  "android-test": {"versionCode": 40, "versionName": "1.2.8"},
-  "ios-test": {"versionCode": 8, "versionName": "1.2.8"}
+  "android-test": {"versionCode": 41, "versionName": "1.2.9"},
+  "ios-test": {"versionCode": 9, "versionName": "1.2.9"}
 }
